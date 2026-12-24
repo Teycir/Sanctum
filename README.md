@@ -25,7 +25,7 @@ _Scan the QR code or copy the wallet address above._
 ![Storage](https://img.shields.io/badge/Storage-IPFS-neon_green?style=for-the-badge)
 ![Hosting](https://img.shields.io/badge/Hosting-Cloudflare%20Pages-neon_green?style=for-the-badge)
 
-<a href="https://sanctumvault.online">
+<a href="https://sanctum-vault.pages.dev">
   <img src="public/sanctum_ascii.svg" alt="Sanctum Vault Animation">
 </a>
 
@@ -208,7 +208,7 @@ Vault 3 link: Encrypted USB drive in safe location
 
 ## 🐦 Warrant Canary
 
-**[View Live Canary](https://sanctumvault.online/canary)** - Auto-updates with current timestamp on every visit
+**[View Live Canary](https://sanctum-vault.pages.dev/canary)** - Auto-updates with current timestamp on every visit
 
 
 **Statement:**
@@ -263,7 +263,7 @@ As of the date above, Sanctum developers have:
 
 ### For Users
 
-1. Visit [sanctumvault.online](https://sanctumvault.online)
+1. Visit [sanctum-vault.pages.dev](https://sanctum-vault.pages.dev)
 2. Configure Pinata or Filebase (free IPFS providers)
 3. Create your vault with optional decoy content
 4. Set passphrase for hidden layer
@@ -573,7 +573,7 @@ Business Source License 1.1 - see [LICENSE](./LICENSE) for details.
 
 ## 🔗 Links
 
-- **Website**: [sanctumvault.online](https://sanctumvault.online)
+- **Website**: [sanctum-vault.pages.dev](https://sanctum-vault.pages.dev)
 - **TimeSeal**: [timeseal.online](https://timeseal.online)
 - **Ghost Chat**: [ghost-chat.pages.dev](https://ghost-chat.pages.dev)
 

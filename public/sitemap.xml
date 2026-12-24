@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sanctumvault.online/</loc>
+    <loc>https://sanctum-vault.pages.dev/</loc>
     <lastmod>2026-01-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sanctumvault.online/create</loc>
+    <loc>https://sanctum-vault.pages.dev/create</loc>
     <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sanctumvault.online/faq.html</loc>
+    <loc>https://sanctum-vault.pages.dev/faq.html</loc>
     <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanctumvault.online/how-to-use.html</loc>
+    <loc>https://sanctum-vault.pages.dev/how-to-use.html</loc>
     <lastmod>2026-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

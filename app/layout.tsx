@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://sanctumvault.online'),
+  metadataBase: new URL('https://sanctum-vault.pages.dev'),
   title: {
     default: "Sanctum - Zero-Trust Encrypted Vault with Plausible Deniability",
     template: "%s | Sanctum Vault"
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://sanctumvault.online",
+    url: "https://sanctum-vault.pages.dev",
     title: "Sanctum - Zero-Trust Encrypted Vault with Plausible Deniability",
     description: "Military-grade encrypted vault for high-risk users. XChaCha20-Poly1305 encryption, IPFS storage, plausible deniability. 100% free.",
     siteName: "Sanctum Vault",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://sanctumvault.online"
+    canonical: "https://sanctum-vault.pages.dev"
   },
   category: "Security",
 };
@@ -80,7 +80,7 @@ export default function RootLayout({
                 "priceCurrency": "USD"
               },
               "description": "Zero-trust encrypted vault system with plausible deniability for activists, journalists, and whistleblowers. Features XChaCha20-Poly1305 encryption and IPFS storage.",
-              "url": "https://sanctumvault.online",
+              "url": "https://sanctum-vault.pages.dev",
               "author": {
                 "@type": "Person",
                 "name": "Teycir Ben Soltane",
